@@ -81,10 +81,9 @@ ax.invert_yaxis()
 ax.grid(axis="x", linestyle="--", alpha=0.5)
 st.pyplot(fig)
 
-# Footer chữ nhỏ (nhớ sửa họ tên và MSSV thật của bạn)
 st.markdown(
     "<p style='font-size: 12px; color: gray; text-align: center; margin-top: 24px;'>"
-    "Người thực hiện: Họ và tên — MSSV: 00000000"
+    "Người thực hiện: NGUYEN LE MINH NGOC — MSSV: 082308013857"
     "</p>",
     unsafe_allow_html=True,
 )
